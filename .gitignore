@@ -1,0 +1,44 @@
+# Keep sample submission but ignore other generated outputs
+outputs/*
+!outputs/sample_submission
+
+# Original template files (keep only our completed version)
+Innodata _ IDEA SUBMISSION.pptx
+Innodata AI Hackathon - Participant Submission Process and Guidelines.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Playwright
+playwright-report/
+test-results/
